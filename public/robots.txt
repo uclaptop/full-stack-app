@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow Admin routes
+Disallow: /uclaptop
+Disallow: /uclaptop/dashboard
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://universalcomputers.in/sitemap.xml

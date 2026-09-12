@@ -85,7 +85,7 @@ export const CategoryCollections: React.FC = () => {
         </div>
 
         {/* 5-Card Category Grid (Exact Match to Reference Site) */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 mb-16">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6 mb-10">
           {CATEGORIES.map((cat, index) => (
             <motion.a
               key={cat.id}
@@ -118,6 +118,31 @@ export const CategoryCollections: React.FC = () => {
               </div>
             </motion.a>
           ))}
+        </div>
+
+        {/* Proddatur SEO Quick Navigation Hub */}
+        <div className="mb-12 p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col lg:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-2 text-xs font-bold text-slate-700 shrink-0">
+            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span>Popular in Proddatur:</span>
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
+            <a href="/refurbished-laptops-proddatur" className="px-3 py-1.5 rounded-full bg-white hover:bg-[#0B1E3D] text-slate-700 hover:text-white border border-slate-200 font-semibold transition-all shadow-2xs">
+              Refurbished Laptops
+            </a>
+            <a href="/student-laptops-proddatur" className="px-3 py-1.5 rounded-full bg-white hover:bg-[#0B1E3D] text-slate-700 hover:text-white border border-slate-200 font-semibold transition-all shadow-2xs">
+              Student Laptops (from ₹14,999)
+            </a>
+            <a href="/business-laptops-proddatur" className="px-3 py-1.5 rounded-full bg-white hover:bg-[#0B1E3D] text-slate-700 hover:text-white border border-slate-200 font-semibold transition-all shadow-2xs">
+              Business & Office Laptops
+            </a>
+            <a href="/laptop-service-proddatur" className="px-3 py-1.5 rounded-full bg-white hover:bg-[#0B1E3D] text-slate-700 hover:text-white border border-slate-200 font-semibold transition-all shadow-2xs">
+              Laptop Service & Repair
+            </a>
+            <a href="/used-refurbished-laptops-proddatur" className="px-3 py-1.5 rounded-full bg-white hover:bg-[#0B1E3D] text-slate-700 hover:text-white border border-slate-200 font-semibold transition-all shadow-2xs">
+              Dell, HP & Lenovo
+            </a>
+          </div>
         </div>
 
       </div>

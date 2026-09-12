@@ -385,7 +385,7 @@ export const Footer = () => {
             </div>
           </div>
 
-          {/* Column 2: Quick Links (2 cols) */}
+          {/* Column 2: Collections (2 cols) */}
           <div className="lg:col-span-2 space-y-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-[#E8A93B]">
               Collections
@@ -395,26 +395,46 @@ export const Footer = () => {
               <li><a href="#collections" className="hover:text-white hover:underline transition-colors">Tiny PC</a></li>
               <li><a href="#collections" className="hover:text-white hover:underline transition-colors">Desktops</a></li>
               <li><a href="#collections" className="hover:text-white hover:underline transition-colors">Monitors</a></li>
-              <li><a href="#collections" className="hover:text-white hover:underline transition-colors">Accessories</a></li>
+              <li><a href="/products" className="hover:text-white hover:underline transition-colors">All Inventory</a></li>
             </ul>
           </div>
 
-          {/* Column 3: Navigation (2 cols) */}
-          <div className="lg:col-span-2 space-y-4">
+          {/* Column 3: Proddatur Local Guides (3 cols) */}
+          <div className="lg:col-span-3 space-y-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-[#E8A93B]">
-              Navigation
+              Proddatur Guides
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-300 font-medium">
-              <li><a href="#" className="hover:text-white hover:underline transition-colors">Home</a></li>
-              <li><a href="#about" className="hover:text-white hover:underline transition-colors">About Us</a></li>
-              <li><a href="#products" className="hover:text-white hover:underline transition-colors">Trending Deals</a></li>
-              <li><a href="#contact" className="hover:text-white hover:underline transition-colors">Store Visit</a></li>
-              <li><a href="/uclaptop" className="hover:text-[#E8A93B] transition-colors">Admin Portal</a></li>
+              <li>
+                <a href="/refurbished-laptops-proddatur" className="hover:text-white hover:underline transition-colors block">
+                  Refurbished Laptops
+                </a>
+              </li>
+              <li>
+                <a href="/student-laptops-proddatur" className="hover:text-white hover:underline transition-colors block">
+                  Student Laptops (from ₹14,999)
+                </a>
+              </li>
+              <li>
+                <a href="/business-laptops-proddatur" className="hover:text-white hover:underline transition-colors block">
+                  Business & Office Laptops
+                </a>
+              </li>
+              <li>
+                <a href="/laptop-service-proddatur" className="hover:text-white hover:underline transition-colors block">
+                  Laptop Service & Repair
+                </a>
+              </li>
+              <li>
+                <a href="/used-refurbished-laptops-proddatur" className="hover:text-white hover:underline transition-colors block">
+                  Used Dell, HP & Lenovo
+                </a>
+              </li>
             </ul>
           </div>
 
-          {/* Column 4: Contact & Hours (3 cols) */}
-          <div className="lg:col-span-3 space-y-4">
+          {/* Column 4: Contact & Hours (2 cols) */}
+          <div className="lg:col-span-2 space-y-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-[#E8A93B]">
               Store Timings
             </h4>
@@ -468,6 +488,26 @@ export const Footer = () => {
             </div>
           </div>
 
+        </div>
+
+        {/* ── SEO Keyword Index Row ── */}
+        <div className="py-6 border-b border-white/10 text-[11px] text-slate-400 space-y-2">
+          <div className="font-bold text-slate-300 uppercase tracking-wider text-[10px]">
+            Popular Local Hubs in Proddatur & Kadapa District:
+          </div>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 leading-relaxed">
+            <a href="/refurbished-laptops-proddatur" className="hover:text-[#E8A93B] transition-colors">Refurbished Laptops in Proddatur</a>
+            <span>•</span>
+            <a href="/student-laptops-proddatur" className="hover:text-[#E8A93B] transition-colors">Student Coding Laptops Proddatur</a>
+            <span>•</span>
+            <a href="/business-laptops-proddatur" className="hover:text-[#E8A93B] transition-colors">Corporate Business Laptops</a>
+            <span>•</span>
+            <a href="/laptop-service-proddatur" className="hover:text-[#E8A93B] transition-colors">Laptop Repair & Service Center Proddatur</a>
+            <span>•</span>
+            <a href="/used-refurbished-laptops-proddatur" className="hover:text-[#E8A93B] transition-colors">Used Dell, HP & Lenovo Laptops</a>
+            <span>•</span>
+            <a href="/products" className="hover:text-[#E8A93B] transition-colors">Second Hand Laptops Kadapa</a>
+          </div>
         </div>
 
         {/* ── Bottom Bar ── */}

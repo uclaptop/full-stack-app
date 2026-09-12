@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
-import { Save, Loader2, CheckCircle2, Globe, Layout, Phone, Heart } from 'lucide-react';
+import { Save, Loader2, CheckCircle2, Globe, Layout, Phone, Heart, Search, GraduationCap, Briefcase, Wrench, Laptop } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 
 type ContentMap = Record<string, string>;
@@ -86,6 +86,61 @@ const SECTIONS = [
       { key: 'footer.instagram_url', label: 'Instagram URL' },
       { key: 'footer.youtube_url', label: 'YouTube URL' },
       { key: 'footer.facebook_url', label: 'Facebook URL' },
+    ],
+  },
+  {
+    label: 'SEO Page 1: Refurbished Laptops (/refurbished-laptops-proddatur)',
+    color: 'cyan',
+    icon: Laptop,
+    fields: [
+      { key: 'seo.refurbished-laptops-proddatur.title', label: 'SEO Title Tag (<title>)' },
+      { key: 'seo.refurbished-laptops-proddatur.h1', label: 'Main H1 Heading' },
+      { key: 'seo.refurbished-laptops-proddatur.subtitle', label: 'Page Subtitle', multiline: true },
+      { key: 'seo.refurbished-laptops-proddatur.desc', label: 'Meta Description (Google Snippet)', multiline: true },
+    ],
+  },
+  {
+    label: 'SEO Page 2: Student Laptops (/student-laptops-proddatur)',
+    color: 'orange',
+    icon: GraduationCap,
+    fields: [
+      { key: 'seo.student-laptops-proddatur.title', label: 'SEO Title Tag (<title>)' },
+      { key: 'seo.student-laptops-proddatur.h1', label: 'Main H1 Heading' },
+      { key: 'seo.student-laptops-proddatur.subtitle', label: 'Page Subtitle', multiline: true },
+      { key: 'seo.student-laptops-proddatur.desc', label: 'Meta Description (Google Snippet)', multiline: true },
+    ],
+  },
+  {
+    label: 'SEO Page 3: Business & Office Laptops (/business-laptops-proddatur)',
+    color: 'blue',
+    icon: Briefcase,
+    fields: [
+      { key: 'seo.business-laptops-proddatur.title', label: 'SEO Title Tag (<title>)' },
+      { key: 'seo.business-laptops-proddatur.h1', label: 'Main H1 Heading' },
+      { key: 'seo.business-laptops-proddatur.subtitle', label: 'Page Subtitle', multiline: true },
+      { key: 'seo.business-laptops-proddatur.desc', label: 'Meta Description (Google Snippet)', multiline: true },
+    ],
+  },
+  {
+    label: 'SEO Page 4: Laptop Service & Repair (/laptop-service-proddatur)',
+    color: 'green',
+    icon: Wrench,
+    fields: [
+      { key: 'seo.laptop-service-proddatur.title', label: 'SEO Title Tag (<title>)' },
+      { key: 'seo.laptop-service-proddatur.h1', label: 'Main H1 Heading' },
+      { key: 'seo.laptop-service-proddatur.subtitle', label: 'Page Subtitle', multiline: true },
+      { key: 'seo.laptop-service-proddatur.desc', label: 'Meta Description (Google Snippet)', multiline: true },
+    ],
+  },
+  {
+    label: 'SEO Page 5: Dell, HP & Lenovo Laptops (/used-refurbished-laptops-proddatur)',
+    color: 'purple',
+    icon: Search,
+    fields: [
+      { key: 'seo.used-refurbished-laptops-proddatur.title', label: 'SEO Title Tag (<title>)' },
+      { key: 'seo.used-refurbished-laptops-proddatur.h1', label: 'Main H1 Heading' },
+      { key: 'seo.used-refurbished-laptops-proddatur.subtitle', label: 'Page Subtitle', multiline: true },
+      { key: 'seo.used-refurbished-laptops-proddatur.desc', label: 'Meta Description (Google Snippet)', multiline: true },
     ],
   },
 ];

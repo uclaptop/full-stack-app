@@ -22,6 +22,7 @@ import Dashboard from './admin/Dashboard';
 import ProtectedRoute from './admin/ProtectedRoute';
 import AllProductsPage from './pages/AllProductsPage';
 import ProductDetailsPage from './pages/ProductDetailsPage';
+import SEOLandingPage from './pages/SEOLandingPage';
 
 function MainSite() {
   const location = useLocation();
@@ -75,6 +76,14 @@ export default function App() {
       <Route path="/catalog" element={<AllProductsPage />} />
       <Route path="/product/:id" element={<ProductDetailsPage />} />
       <Route path="/products/:id" element={<ProductDetailsPage />} />
+
+      {/* 5 SEO Landing Pages for Proddatur */}
+      <Route path="/refurbished-laptops-proddatur" element={<SEOLandingPage pageId="refurbished-laptops-proddatur" />} />
+      <Route path="/student-laptops-proddatur" element={<SEOLandingPage pageId="student-laptops-proddatur" />} />
+      <Route path="/business-laptops-proddatur" element={<SEOLandingPage pageId="business-laptops-proddatur" />} />
+      <Route path="/laptop-service-proddatur" element={<SEOLandingPage pageId="laptop-service-proddatur" />} />
+      <Route path="/used-refurbished-laptops-proddatur" element={<SEOLandingPage pageId="used-refurbished-laptops-proddatur" />} />
+
       <Route path="/uclaptop" element={<AdminLogin />} />
       <Route
         path="/uclaptop/dashboard"
