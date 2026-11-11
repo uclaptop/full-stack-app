@@ -16,9 +16,9 @@ export function resolveProductImage(imgUrl?: string, productName: string = ''): 
     return trimmed;
   }
 
-  // If it's an ephemeral / broken legacy uploads path from previous server runs
-  if (trimmed.startsWith('/uploads/') || trimmed.includes('1786887')) {
-    return getFallbackForName(productName);
+  // Uploaded files are served from the same origin as the storefront.
+  if (trimmed.startsWith('/uploads/')) {
+    return encodeURI(trimmed);
   }
 
   // Normalize filenames with double spaces or uppercase into clean public paths
@@ -96,8 +96,12 @@ export function resolveProductGallery(product: any): string[] {
 }
 
 export function resolveProductPrice(priceRaw: any, name: string = ''): number {
-  const num = Number(priceRaw);
-  if (!isNaN(num) && num > 1000) return num;
+  const raw = typeof priceRaw === 'string' ? priceRaw.trim() : priceRaw;
+  if (raw !== null && raw !== undefined && raw !== '') {
+    const normalized = String(raw).replace(/[₹,\s]/g, '');
+    const num = Number(normalized);
+    if (Number.isFinite(num) && num >= 0) return num;
+  }
 
   const lower = (name || '').toLowerCase();
   if (lower.includes('5530') || lower.includes('precision')) return 39999;

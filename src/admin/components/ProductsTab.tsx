@@ -510,6 +510,7 @@ export default function ProductsTab() {
                     <input
                       type="text"
                       value={form.name}
+                      data-testid="product-name-input"
                       onChange={e => setForm(f => ({ ...f, name: e.target.value }))}
                       placeholder="e.g. Dell Latitude 5410 i7 10th Gen Refurbished Laptop"
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-slate-900 placeholder:text-slate-400 outline-none focus:border-brand-blue focus:bg-white text-sm transition-all"
@@ -590,6 +591,7 @@ export default function ProductsTab() {
                   <input
                     type="text"
                     value={form.specs}
+                    data-testid="product-specs-input"
                     onChange={e => setForm(f => ({ ...f, specs: e.target.value }))}
                     placeholder="e.g. Intel Core i7 10th Gen | 16GB RAM | 512GB NVMe SSD | 14.0 FHD IPS"
                     className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-slate-900 placeholder:text-slate-400 outline-none focus:border-brand-blue focus:bg-white text-sm transition-all"
@@ -606,6 +608,7 @@ export default function ProductsTab() {
                       <input
                         type="number"
                         value={form.price}
+                        data-testid="product-price-input"
                         onChange={e => setForm(f => ({ ...f, price: e.target.value }))}
                         placeholder="e.g. 33434"
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-slate-900 placeholder:text-slate-400 outline-none focus:border-emerald-600 text-sm font-bold shadow-2xs"
@@ -618,6 +621,7 @@ export default function ProductsTab() {
                       <input
                         type="number"
                         value={form.mrp}
+                        data-testid="product-mrp-input"
                         onChange={e => setForm(f => ({ ...f, mrp: e.target.value }))}
                         placeholder="e.g. 86000"
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-slate-900 placeholder:text-slate-400 outline-none focus:border-red-600 text-sm font-bold shadow-2xs"
@@ -699,6 +703,7 @@ export default function ProductsTab() {
                   type="button"
                   whileHover={{ scale: 1.01 }} whileTap={{ scale: 0.99 }}
                   onClick={handleSave}
+                  data-testid="save-product-button"
                   disabled={saving || !form.name || !form.image_url || !form.specs}
                   className="flex-1 bg-[#0B1E3D] hover:bg-[#133da6] text-white py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider shadow-lg shadow-[#0B1E3D]/20 transition-all disabled:opacity-50 flex items-center justify-center gap-2 cursor-pointer"
                 >

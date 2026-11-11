@@ -85,6 +85,7 @@ export default function ImageUploader({ currentImage = '', onImageSelected, labe
           method: 'POST',
           headers: { Authorization: `Bearer ${token}` },
           body: formData,
+          credentials: 'include',
         });
         if (res.ok) {
           const data = await res.json();
@@ -135,7 +136,7 @@ export default function ImageUploader({ currentImage = '', onImageSelected, labe
   };
 
   return (
-    <div className="bg-slate-50/90 border border-slate-200/90 rounded-2xl p-4 flex flex-col justify-between space-y-3 font-['Inter',sans-serif] text-slate-900">
+    <div data-testid="image-uploader" className="bg-slate-50/90 border border-slate-200/90 rounded-2xl p-4 flex flex-col justify-between space-y-3 font-['Inter',sans-serif] text-slate-900">
       
       {/* Slot Header */}
       <div>
@@ -226,6 +227,7 @@ export default function ImageUploader({ currentImage = '', onImageSelected, labe
             type="file"
             accept="image/*"
             onChange={handleLocalUpload}
+            data-testid="image-upload-input"
             className="hidden"
           />
         </div>
