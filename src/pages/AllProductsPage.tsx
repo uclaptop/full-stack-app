@@ -28,7 +28,20 @@ export const AllProductsPage = () => {
     window.scrollTo(0, 0);
   }, []);
 
-  const allCategories = ['All', 'Laptops', 'Tiny PC', 'Monitors', 'Desktops', 'Peripherals', 'Business', 'Student', 'Gaming'];
+  const allCategories = [
+    'All',
+    'Laptops',
+    'Tiny PC',
+    'Monitors',
+    'Desktops',
+    'Peripherals',
+    'Business',
+    'High Performance',
+    'Student',
+    'Developer',
+    'Graphics & Gaming',
+    'Gaming',
+  ];
 
   const allProducts = useMemo(() => {
     if (dbProducts && dbProducts.length > 0) {

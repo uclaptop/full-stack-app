@@ -78,7 +78,7 @@ export default function ProductsTab() {
   const fetchProducts = async () => {
     setLoading(true);
     try {
-      const r = await fetch('/api/products/all', { headers: authHeader() });
+      const r = await fetch('/api/products/all', { headers: authHeader(), credentials: 'include' });
       if (r.ok) setProducts(await r.json());
     } finally {
       setLoading(false);
@@ -152,6 +152,7 @@ export default function ProductsTab() {
         method,
         headers: authHeader(),
         body: JSON.stringify(payload),
+        credentials: 'include',
       });
       if (res.ok) {
         setModalOpen(false);
@@ -164,19 +165,19 @@ export default function ProductsTab() {
   };
 
   const handleToggle = async (id: number) => {
-    await fetch(`/api/products/${id}/toggle`, { method: 'PUT', headers: authHeader() });
+    await fetch(`/api/products/${id}/toggle`, { method: 'PUT', headers: authHeader(), credentials: 'include' });
     fetchProducts();
     refreshProducts();
   };
 
   const handleToggleTrending = async (id: number) => {
-    await fetch(`/api/products/${id}/toggle-trending`, { method: 'PUT', headers: authHeader() });
+    await fetch(`/api/products/${id}/toggle-trending`, { method: 'PUT', headers: authHeader(), credentials: 'include' });
     fetchProducts();
     refreshProducts();
   };
 
   const handleDelete = async (id: number) => {
-    await fetch(`/api/products/${id}`, { method: 'DELETE', headers: authHeader() });
+    await fetch(`/api/products/${id}`, { method: 'DELETE', headers: authHeader(), credentials: 'include' });
     setDeleteId(null);
     fetchProducts();
     refreshProducts();
