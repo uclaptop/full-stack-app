@@ -7,4 +7,4 @@ Disallow: /uclaptop/dashboard
 Disallow: /admin
 Disallow: /api/
 
-Sitemap: https://universalcomputers.in/sitemap.xml
+Sitemap: https://universalcomputers.net/sitemap.xml
